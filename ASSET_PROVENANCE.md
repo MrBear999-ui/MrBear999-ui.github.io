@@ -26,6 +26,15 @@ They document the owner's physical making process and project output. The publis
 
 `assets/images/nhanes/dashboard.webp` is a screenshot of the public aggregate-results dashboard in the `nhanes-healthy-aging-diet-analysis` repository. It contains no person-level records.
 
+## HumanClaw team-project evidence
+
+The following files come from the `docs/verification/` directory of the HumanClaw RV32I CPU repository and are used in the portfolio with the project contributor's authorization:
+
+- `assets/images/humanclaw/pipeline-design.png`
+- `assets/images/humanclaw/snake-vga.png`
+
+The architecture image documents the five-stage datapath, forwarding and redirect paths. The Snake image documents the 640×480 VGA Bonus output. Separate AI-generated game artwork is not used. These two project-evidence images are not covered by the website's MIT code license.
+
 ## AI-generated decorative images
 
 The following decorative backgrounds were generated with OpenAI image generation on 2026-07-27 for this portfolio:
