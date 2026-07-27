@@ -53,7 +53,7 @@
   }
 
   const rotatingWord = document.querySelector(".rotating-word");
-  const phrases = ["能玩的脸谱", "能旋转的模型", "能被验证的数据"];
+  const phrases = ["能玩的脸谱", "能旋转的模型", "能被验证的数据", "能跑起游戏的 CPU"];
   let phraseIndex = 0;
   let phraseTimer;
 
