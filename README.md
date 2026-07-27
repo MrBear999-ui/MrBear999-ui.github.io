@@ -1,24 +1,29 @@
-# 熊阔豪 · Portfolio
+# 熊阔豪 · Creative Developer Portfolio
 
-面向软件、AI、计算机视觉与数据分析实习申请的个人作品集。
+面向生成式 AI、计算机视觉、创意开发与数据产品实习的个人作品集。
+
+## 视觉方向
+
+`Digital Folklore × Creative Engineering`
+
+- 使用绘朱颜项目的真实脸谱、制作过程、交互界面和 3D 打印素材。
+- 为本作品集额外生成的 AI 装饰图只作为氛围背景，不冒充真实项目结果。
+- 原生 HTML、CSS、JavaScript 实现文字揭示、视差、磁吸按钮、卡片倾斜、数据计数和可访问的脸谱切换。
+- 支持 `prefers-reduced-motion`，移动端自动关闭高强度指针交互。
+- 项目视频默认不自动播放，保留浏览器原生播放、暂停和进度控制。
 
 ## 本地预览
 
-这是一个不需要构建步骤的静态网站。可直接打开 `index.html`，或在目录中运行：
-
-```bash
-python -m http.server 8000
+```powershell
+py -3.12 -m http.server 8000 --bind 127.0.0.1
 ```
 
-然后访问 `http://127.0.0.1:8000`。
+访问 `http://127.0.0.1:8000/`。
 
-## 技术
+## 素材
 
-- Semantic HTML
-- Responsive CSS
-- Vanilla JavaScript
-- GitHub Pages
+素材来源与用途见 [ASSET_PROVENANCE.md](ASSET_PROVENANCE.md)。
 
 ## License
 
-网站代码使用 MIT License。项目内容与品牌素材的权利归各自项目所有。
+网站代码使用 MIT License。项目图片、视频和品牌素材不随代码许可证再授权。

@@ -1,200 +1,449 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="no-js">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080909" />
     <meta
       name="description"
-      content="熊阔豪的个人作品集：AI 应用、计算机视觉、交互系统与软件工程项目。"
+      content="熊阔豪的个人作品集：生成式 AI、计算机视觉、数字民俗、交互体验与可复现数据分析。"
     />
-    <meta property="og:title" content="熊阔豪 · AI / CV / Software Portfolio" />
-    <meta property="og:description" content="AI 应用、计算机视觉、交互系统与可复现数据分析作品集。" />
     <meta property="og:type" content="website" />
+    <meta property="og:title" content="熊阔豪 · Creative Developer" />
+    <meta
+      property="og:description"
+      content="把生成式 AI、计算机视觉与数据做成有人愿意点开、玩完、记住的体验。"
+    />
     <meta property="og:url" content="https://mrbear999-ui.github.io/" />
-    <meta name="theme-color" content="#f3efe6" />
+    <meta
+      property="og:image"
+      content="https://mrbear999-ui.github.io/assets/images/og-cover.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href="https://mrbear999-ui.github.io/" />
-    <title>熊阔豪 · AI / CV / Software Portfolio</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "熊阔豪",
-        "alternateName": "Xiong Kuohao",
-        "affiliation": "Southern University of Science and Technology",
-        "url": "https://mrbear999-ui.github.io/",
-        "sameAs": ["https://github.com/MrBear999-ui"]
-      }
-    </script>
+    <script src="script.js" defer></script>
+    <title>熊阔豪 · Creative Developer</title>
   </head>
   <body>
     <a class="skip-link" href="#main">跳到主要内容</a>
 
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <div class="pointer-aura" aria-hidden="true"></div>
+
     <header class="site-header" data-header>
-      <a class="wordmark" href="#top" aria-label="返回首页">
-        <span>熊阔豪</span>
-        <small>XIONG KUOHAO</small>
+      <a class="brand magnetic" href="#top" aria-label="返回首页">
+        <span class="brand-mark">KX</span>
+        <span class="brand-name">熊阔豪</span>
       </a>
-      <nav aria-label="主要导航">
+
+      <nav class="site-nav" aria-label="主要导航">
         <a href="#work">作品</a>
         <a href="#about">关于</a>
-        <a href="#contact">联系</a>
+        <a class="nav-contact magnetic" href="mailto:12411821@mail.sustech.edu.cn">联系</a>
       </nav>
     </header>
 
     <main id="main">
-      <section class="hero" id="top">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-noise" aria-hidden="true"></div>
+
         <div class="hero-copy">
-          <p class="eyebrow"><span></span> OPEN TO INTERNSHIPS · 2026</p>
-          <h1>
-            把 AI 与代码，<br />
-            做成<span>能被使用的产品</span>。
-          </h1>
-          <p class="hero-lede">
-            南方科技大学学生开发者，关注 AI 应用、计算机视觉与交互系统。
-            我喜欢从真实问题出发，把原型推进到可运行、可验证、可展示的完整体验。
+          <p class="eyebrow hero-eyebrow" data-reveal>
+            <span>熊阔豪</span>
+            <span>CREATIVE DEVELOPER</span>
+            <span>SUSTECH</span>
           </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#work">查看代表项目</a>
+
+          <h1 class="hero-title" id="hero-title">
+            <span class="title-line"><span>我不满足于</span></span>
+            <span class="title-line"><span class="title-outline">模型跑通。</span></span>
+            <span class="title-line"><span>我想把它做成</span></span>
+            <span class="title-line"><span class="title-accent">被人玩过、记住。</span></span>
+          </h1>
+
+          <p class="hero-intro" data-reveal>
+            南方科技大学学生开发者。正在做生成式 AI、计算机视觉、数字文化体验与数据产品。
+          </p>
+
+          <div class="hero-actions" data-reveal>
+            <a class="button button-primary magnetic" href="#work">
+              <span>看我做过什么</span><span aria-hidden="true">↘</span>
+            </a>
             <a
-              class="button button-ghost"
+              class="button button-ghost magnetic"
               href="https://github.com/MrBear999-ui"
               target="_blank"
               rel="noreferrer"
-              >GitHub ↗</a
             >
+              <span>GitHub</span><span aria-hidden="true">↗</span>
+            </a>
           </div>
+
+          <p class="hero-rotator" data-reveal>
+            <span>我在做</span>
+            <span class="rotating-word" aria-hidden="true">能玩的脸谱</span>
+            <span class="sr-only">能玩的脸谱、能旋转的模型、能被验证的数据。</span>
+          </p>
         </div>
 
-        <div class="hero-visual" aria-hidden="true">
-          <svg viewBox="0 0 520 620" role="img">
-            <defs>
-              <linearGradient id="mask-fill" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#d8523b" />
-                <stop offset="1" stop-color="#9e2f28" />
-              </linearGradient>
-              <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
-                <feDropShadow dx="0" dy="18" stdDeviation="18" flood-opacity="0.16" />
-              </filter>
-            </defs>
-            <path class="orbit orbit-a" d="M49 315C93 106 383 70 469 267c87 200-119 335-288 254C21 445 8 414 49 315Z" />
-            <path class="orbit orbit-b" d="M122 66c148-67 344 70 333 257-11 185-213 282-350 158C-23 365-11 126 122 66Z" />
-            <g filter="url(#shadow)">
-              <path
-                fill="url(#mask-fill)"
-                d="M260 104c105 0 164 81 157 184-8 111-67 229-157 242-90-13-149-131-157-242-7-103 52-184 157-184Z"
-              />
-              <path fill="#f3efe6" d="M151 283c28-39 63-54 101-36-12 49-54 67-101 36Zm218 0c-47 31-89 13-101-36 38-18 73-3 101 36Z" />
-              <path fill="#1d2624" d="M174 277c18-19 38-24 59-13-13 23-35 31-59 13Zm172 0c-24 18-46 10-59-13 21-11 41-6 59 13Z" />
-              <path fill="#f0c35a" d="m260 126 27 68-27 41-27-41 27-68Zm0 224 44 75-44 59-44-59 44-75Z" />
-              <path fill="none" stroke="#f3efe6" stroke-width="10" stroke-linecap="round" d="M159 190c39 9 64 35 73 76M361 190c-39 9-64 35-73 76M154 362c42-4 75 11 106 42 31-31 64-46 106-42" />
-              <path fill="none" stroke="#1d2624" stroke-width="7" stroke-linecap="round" d="M203 325c18 17 37 25 57 25s39-8 57-25" />
-            </g>
-            <circle cx="63" cy="190" r="8" fill="#f0c35a" />
-            <circle cx="459" cy="407" r="11" fill="#d8523b" />
-            <circle cx="414" cy="94" r="5" fill="#1d2624" />
-          </svg>
-          <p class="visual-caption"><strong>AI × CV × INTERACTION</strong><span>BUILD / TEST / SHIP</span></p>
+        <figure class="mask-constellation" data-parallax-stage aria-label="绘朱颜项目生成的四款英歌脸谱">
+          <span class="mask-orbit orbit-one" aria-hidden="true"></span>
+          <span class="mask-orbit orbit-two" aria-hidden="true"></span>
+          <img
+            class="hero-mask hero-mask-bronze"
+            src="assets/images/hero/mask-bronze.webp"
+            alt=""
+            width="1080"
+            height="1080"
+            data-depth="0.32"
+          />
+          <img
+            class="hero-mask hero-mask-ivory"
+            src="assets/images/hero/mask-ivory.webp"
+            alt=""
+            width="1080"
+            height="1080"
+            data-depth="0.48"
+          />
+          <img
+            class="hero-mask hero-mask-teal"
+            src="assets/images/hero/mask-teal.webp"
+            alt=""
+            width="1080"
+            height="1080"
+            data-depth="0.62"
+          />
+          <img
+            class="hero-mask hero-mask-vermilion"
+            src="assets/images/hero/mask-vermilion.webp"
+            alt=""
+            width="1080"
+            height="1080"
+            data-depth="0.84"
+          />
+          <figcaption>Project 01 · Huizhuyan</figcaption>
+        </figure>
+
+        <a class="scroll-cue" href="#manifesto">
+          <span>SCROLL TO EXPLORE</span>
+          <span class="scroll-line" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <div class="motion-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>DIGITAL FOLKLORE</span><i>✦</i>
+          <span>GENERATIVE AI</span><i>✦</i>
+          <span>COMPUTER VISION</span><i>✦</i>
+          <span>DATA SYSTEMS</span><i>✦</i>
+          <span>INTERACTION DESIGN</span><i>✦</i>
+          <span>DIGITAL FOLKLORE</span><i>✦</i>
+          <span>GENERATIVE AI</span><i>✦</i>
+          <span>COMPUTER VISION</span><i>✦</i>
+          <span>DATA SYSTEMS</span><i>✦</i>
+          <span>INTERACTION DESIGN</span><i>✦</i>
+        </div>
+      </div>
+
+      <section class="manifesto" id="manifesto" aria-labelledby="manifesto-title">
+        <h2 class="sr-only" id="manifesto-title">创作立场</h2>
+        <div class="section-label" data-reveal>
+          <span>00</span><span>POSITION</span>
+        </div>
+        <p class="manifesto-copy" data-reveal>
+          我喜欢文化与技术交界的项目：<em>一边做视觉和交互，</em>一边追问它是否真的能被运行、被理解、被验证。
+        </p>
+        <div class="manifesto-notes" data-reveal>
+          <p>数字民俗不是给传统贴一层科技皮肤。</p>
+          <p>数据诚实也不意味着把作品集写成审计报告。</p>
         </div>
       </section>
 
-      <section class="signal-strip" aria-label="能力概览">
-        <p>PYTHON</p><i></i><p>COMPUTER VISION</p><i></i><p>DATA ANALYSIS</p><i></i><p>WEB</p><i></i><p>STATISTICAL MODELING</p>
-      </section>
-
-      <section class="work section" id="work">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">SELECTED WORK</p>
-            <h2>代表项目</h2>
+      <section class="project project-yingge" id="work" aria-labelledby="yingge-title">
+        <div class="project-glow" aria-hidden="true"></div>
+        <header class="project-heading" data-reveal>
+          <div class="section-label section-label-light">
+            <span>01</span><span>SELECTED WORK</span>
           </div>
-          <p>不只展示“写了什么”，也说明为什么做、如何取舍，以及最终交付了什么。</p>
-        </div>
+          <p>GENERATIVE CULTURE EXPERIENCE</p>
+          <h2 id="yingge-title"><span>绘朱颜</span><small>Huizhuyan</small></h2>
+          <p class="project-lead">
+            八道问题之后，一张脸谱开始有了性格、尺度和三维形态。
+          </p>
+        </header>
 
-        <article class="project project-featured reveal">
-          <div class="project-art art-yingge" aria-hidden="true">
-            <span class="art-index">01</span>
-            <div class="mini-mask mini-mask-a"></div>
-            <div class="mini-mask mini-mask-b"></div>
-            <div class="mini-mask mini-mask-c"></div>
-            <p>GENERATIVE CULTURE<br />INTERACTIVE EXPERIENCE</p>
-          </div>
-          <div class="project-copy">
-            <p class="project-kicker">AI × COMPUTER VISION × 3D</p>
-            <h3>绘朱颜 · 英歌脸谱互动生成</h3>
-            <p class="project-summary">
-              围绕潮汕英歌文化打造的本地互动应用：通过性格问答接入个性化脸谱生成，并串联脸型测量、3D 建模、打印文件导出、作品谱册与小游戏体验。
+        <div class="yingge-stage">
+          <div class="project-story" data-reveal>
+            <p class="story-index">/ WHY</p>
+            <p class="story-copy">
+              团队把潮汕英歌的脸谱、仪式感与人物性格拆成一条可参与的生成链路：问答、绘面、脸型测量、3D 建模、打印、谱册与小游戏。
             </p>
-            <dl class="project-facts">
-              <div><dt>我的工作</dt><dd>产品流程、AI 生成链路、前后端交互、图像与 3D 打印工作流</dd></div>
-              <div><dt>技术</dt><dd>Python · JavaScript · OpenCV · MediaPipe · GLB/STL/3MF</dd></div>
-              <div><dt>公开状态</dt><dd>代码与测试已公开；大型素材及原项目摄像头模块当前不可从公开镜像复现</dd></div>
-            </dl>
-            <a class="text-link" href="https://github.com/MrBear999-ui/huizhuyan-yingge-face-open-source" target="_blank" rel="noreferrer">查看源码 <span>↗</span></a>
-          </div>
-        </article>
 
-        <article class="project project-secondary reveal">
-          <div class="project-art art-medical" aria-hidden="true">
-            <span class="art-index">02</span>
-            <div class="scan-grid"></div>
-            <div class="scan-focus"></div>
-            <div class="data-curve"><i></i><i></i><i></i><i></i><i></i></div>
-            <p>PUBLIC-USE DATA<br />REPRODUCIBLE ANALYSIS</p>
-          </div>
-          <div class="project-copy">
-            <p class="project-kicker">PUBLIC HEALTH DATA × STATISTICAL MODELING</p>
-            <h3>NHANES Healthy-Aging Diet Analysis</h3>
-            <p class="project-summary">
-              使用 NHANES 2003–2018 public-use 数据重建 PhenoAgeAccel，以加权回归和降秩回归识别相关饮食模式，并用严格的时间拆分检验跨周期表现。
-            </p>
             <dl class="project-facts">
-              <div><dt>项目工作</dt><dd>数据管线、样本筛选、RRR/WLS 建模、时间验证、隐私安全的开源整理</dd></div>
-              <div><dt>结果</dt><dd>最终样本 26,570；2017–2018 最佳周期校准测试 R²=0.0404，明确显示个体预测能力有限</dd></div>
-              <div><dt>边界</dt><dd>观察性关联，非因果、非临床工具；公开仓库只含代码与聚合结果</dd></div>
+              <div><dt>入口</dt><dd>8 道互动问答</dd></div>
+              <div><dt>输出</dt><dd>PNG / GLB / STL / 3MF</dd></div>
+              <div><dt>我的工作</dt><dd>应用开发 / 生成链路 / 开源整理</dd></div>
+              <div><dt>团队成果</dt><dd>黑客松一等奖</dd></div>
             </dl>
+
             <div class="project-links">
-              <a class="text-link" href="https://github.com/MrBear999-ui/nhanes-healthy-aging-diet-analysis" target="_blank" rel="noreferrer">查看源码 <span>↗</span></a>
-              <a class="text-link" href="https://mrbear999-ui.github.io/nhanes-healthy-aging-diet-analysis/" target="_blank" rel="noreferrer">查看结果页 <span>↗</span></a>
+              <a
+                class="text-link magnetic"
+                href="https://github.com/MrBear999-ui/huizhuyan-yingge-face-open-source"
+                target="_blank"
+                rel="noreferrer"
+              >查看源码 <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="#process">看制作过程 <span aria-hidden="true">↓</span></a>
+            </div>
+            <p class="project-caveat">公开仓库为 code-only 镜像；完整大型素材与摄像头变脸模块未随仓库发布。</p>
+          </div>
+
+          <figure class="reel-card tilt-card" data-tilt data-reveal>
+            <video
+              muted
+              loop
+              controls
+              controlslist="nodownload noremoteplayback"
+              playsinline
+              preload="metadata"
+              poster="assets/images/huizhuyan/mask-in-progress.webp"
+              aria-label="绘朱颜项目制作、界面与实体打印片段"
+            >
+              <source src="assets/video/huizhuyan-reel.mp4" type="video/mp4" />
+            </video>
+            <figcaption>
+              <span>16 SEC PROJECT REEL</span>
+              <span>PROCESS → INTERFACE → FABRICATION</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="mask-lab" data-mask-lab data-reveal>
+          <div class="mask-lab-copy">
+            <p class="story-index">/ GENERATED IDENTITIES</p>
+            <h3>不是一张固定脸谱，<br />而是一组会回应人的身份。</h3>
+            <p>这里展示四张项目输出样例；它们不是英歌脸谱的官方人物分类。</p>
+            <div class="mask-tabs" role="group" aria-label="切换脸谱样例">
+              <button type="button" aria-pressed="true" aria-label="显示样例 01：红、黑、金配色脸谱" data-mask-select="0">样例 01</button>
+              <button type="button" aria-pressed="false" aria-label="显示样例 02：白、红、黑配色脸谱" data-mask-select="1">样例 02</button>
+              <button type="button" aria-pressed="false" aria-label="显示样例 03：青绿、白、黑配色脸谱" data-mask-select="2">样例 03</button>
+              <button type="button" aria-pressed="false" aria-label="显示样例 04：赭石、金、黑配色脸谱" data-mask-select="3">样例 04</button>
             </div>
           </div>
-        </article>
-      </section>
 
-      <section class="about section" id="about">
-        <div class="about-intro reveal">
-          <p class="eyebrow">ABOUT</p>
-          <h2>我偏爱复杂问题，<br />但坚持让结果简单。</h2>
+          <div class="mask-lab-stage" aria-live="polite">
+            <span class="mask-lab-ring" aria-hidden="true"></span>
+            <img
+              class="mask-variant is-selected"
+              src="assets/images/hero/mask-vermilion.webp"
+              alt="红、黑、金配色的英歌脸谱样例"
+              aria-hidden="false"
+              width="1080"
+              height="1080"
+              data-mask-variant="0"
+            />
+            <img
+              class="mask-variant"
+              src="assets/images/hero/mask-ivory.webp"
+              alt="白、红、黑配色的英歌脸谱样例"
+              aria-hidden="true"
+              width="1080"
+              height="1080"
+              data-mask-variant="1"
+            />
+            <img
+              class="mask-variant"
+              src="assets/images/hero/mask-teal.webp"
+              alt="青绿、白、黑配色的英歌脸谱样例"
+              aria-hidden="true"
+              width="1080"
+              height="1080"
+              data-mask-variant="2"
+            />
+            <img
+              class="mask-variant"
+              src="assets/images/hero/mask-bronze.webp"
+              alt="赭石、金、黑配色的英歌脸谱样例"
+              aria-hidden="true"
+              width="1080"
+              height="1080"
+              data-mask-variant="3"
+            />
+          </div>
         </div>
-        <div class="about-body reveal">
-          <p>
-            我的项目通常横跨算法、数据、工程与体验：先理解用户真正要完成的任务，再选择合适的模型、数据与交互方式，最后通过测试和文档让项目能够被别人运行和理解。
-          </p>
-          <div class="principles">
-            <div><span>01</span><p><strong>从问题出发</strong>先定义成功标准，再决定技术。</p></div>
-            <div><span>02</span><p><strong>做完整链路</strong>不止停在 Notebook 或单个页面。</p></div>
-            <div><span>03</span><p><strong>让结果可验证</strong>重视测试、文档与可复现性。</p></div>
+
+        <div class="process-gallery" id="process">
+          <figure class="process-card process-card-tall tilt-card" data-tilt data-reveal>
+            <img
+              src="assets/images/huizhuyan/painted-progress.webp"
+              alt="3D 打印英歌脸谱逐步上色的制作过程"
+              width="1600"
+              height="2133"
+              loading="lazy"
+            />
+            <figcaption><span>01</span><span>PRINTED, THEN PAINTED BY HAND</span></figcaption>
+          </figure>
+          <figure class="process-card tilt-card" data-tilt data-reveal>
+            <img
+              src="assets/images/huizhuyan/product-teal.webp"
+              alt="绘朱颜生成的青绿色英歌脸谱成品"
+              width="1254"
+              height="1254"
+              loading="lazy"
+            />
+            <figcaption><span>02</span><span>FROM GENERATION TO A TANGIBLE IDENTITY</span></figcaption>
+          </figure>
+          <div class="process-quote" data-reveal>
+            <span aria-hidden="true">“</span>
+            <p>技术不是最后一层包装。它应该让观众更靠近文化，而不是把文化藏在技术后面。</p>
           </div>
         </div>
       </section>
 
-      <section class="contact section" id="contact">
-        <p class="eyebrow">LET'S BUILD SOMETHING USEFUL</p>
-        <h2>正在寻找 AI、计算机视觉或软件开发实习机会。</h2>
-        <p>如果你在寻找愿意把想法推进到可用产品的实习生，欢迎联系我。</p>
-        <div class="contact-actions">
-          <a class="button button-light" href="mailto:12411821@mail.sustech.edu.cn">发送邮件</a>
-          <a class="button button-outline-light" href="https://github.com/MrBear999-ui" target="_blank" rel="noreferrer">查看 GitHub ↗</a>
+      <section class="project project-nhanes" aria-labelledby="nhanes-title">
+        <div class="data-backdrop" aria-hidden="true"></div>
+        <div class="data-grid" aria-hidden="true"></div>
+
+        <header class="project-heading project-heading-data" data-reveal>
+          <div class="section-label section-label-light">
+            <span>02</span><span>SELECTED WORK</span>
+          </div>
+          <p>PUBLIC-USE DATA × STATISTICAL MODELING</p>
+          <h2 id="nhanes-title"><span>健康老龄化</span><small>NHANES Analysis</small></h2>
+          <p class="project-lead">
+            我整合八个 NHANES 原始周期寻找饮食与健康老化的关系，也保留了模型不够漂亮的答案。
+          </p>
+        </header>
+
+        <div class="data-story">
+          <figure class="dashboard-frame tilt-card" data-tilt data-reveal>
+            <div class="browser-chrome" aria-hidden="true">
+              <span></span><span></span><span></span><i>aggregate results only</i>
+            </div>
+            <img
+              src="assets/images/nhanes/dashboard.webp"
+              alt="NHANES 健康老龄化饮食模式分析结果页，包含样本数、模型系数和主要载荷"
+              width="1440"
+              height="900"
+              loading="lazy"
+            />
+          </figure>
+
+          <div class="data-copy" data-reveal>
+            <p class="story-index">/ THE HONEST RESULT</p>
+            <p class="story-copy">
+              八个周期共有 80,312 条 20 岁以上人口学记录；因完整 PhenoAge 与膳食数据的可比性，六个周期的 26,570 人进入主分析。降秩回归找到了饮食模式，但跨周期预测能力有限——这不是需要藏起来的失败，而是需要解释清楚的结果。
+            </p>
+
+            <div class="metric-grid">
+              <article>
+                <strong data-count data-value="80312">80,312</strong>
+                <span>成年人口学记录</span>
+              </article>
+              <article>
+                <strong data-count data-value="26570">26,570</strong>
+                <span>最终样本</span>
+              </article>
+              <article>
+                <strong data-count data-value="6">6</strong>
+                <span>主分析周期</span>
+              </article>
+              <article>
+                <strong data-count data-value="0.040" data-decimals="3">0.040</strong>
+                <span>留出周期 R²</span>
+              </article>
+            </div>
+
+            <div class="project-links">
+              <a
+                class="text-link magnetic"
+                href="https://mrbear999-ui.github.io/nhanes-healthy-aging-diet-analysis/"
+                target="_blank"
+                rel="noreferrer"
+              >查看结果页 <span aria-hidden="true">↗</span></a>
+              <a
+                class="text-link"
+                href="https://github.com/MrBear999-ui/nhanes-healthy-aging-diet-analysis"
+                target="_blank"
+                rel="noreferrer"
+              >查看源码 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="section-label" data-reveal>
+          <span>03</span><span>BEHIND THE BUILD</span>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-copy" data-reveal>
+            <h2 id="about-title">我喜欢把复杂问题留给自己，<br /><em>把清楚的体验交给别人。</em></h2>
+            <p>
+              我会写代码、做数据，也愿意处理展台上的实体、网页里的节奏和最后一张项目图。因为一个项目被记住，通常不是某个模型参数，而是完整体验真正成立的那一刻。
+            </p>
+            <ul class="about-tags" aria-label="工作方向">
+              <li>Generative AI</li>
+              <li>Computer Vision</li>
+              <li>Data Products</li>
+              <li>Creative Coding</li>
+            </ul>
+          </div>
+
+          <div class="about-collage">
+            <figure class="about-photo about-photo-build tilt-card" data-tilt data-reveal>
+              <img
+                src="assets/images/huizhuyan/mask-in-progress.webp"
+                alt="手持正在上色的 3D 打印英歌脸谱"
+                width="1600"
+                height="2133"
+                loading="lazy"
+              />
+              <figcaption>PHYSICAL ITERATION · LAYER BY LAYER</figcaption>
+            </figure>
+            <figure class="about-photo about-photo-award tilt-card" data-tilt data-reveal>
+              <img
+                src="assets/images/huizhuyan/product-teal.webp"
+                alt="绘朱颜生成的青绿色英歌脸谱成品"
+                width="1254"
+                height="1254"
+                loading="lazy"
+              />
+              <figcaption>PROJECT OUTPUT · TEAL MASK</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact-orbit" aria-hidden="true">
+          <img src="assets/images/hero/mask-vermilion.webp" alt="" width="1080" height="1080" loading="lazy" />
+        </div>
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow">OPEN TO INTERNSHIPS · 2026</p>
+          <h2 id="contact-title">有一个还停在<br />草图里的想法？<br /><span>我们聊聊。</span></h2>
+          <div class="contact-links">
+            <a class="button button-light magnetic" href="mailto:12411821@mail.sustech.edu.cn">发送邮件 ↗</a>
+            <a
+              class="button button-outline-light magnetic"
+              href="https://github.com/MrBear999-ui"
+              target="_blank"
+              rel="noreferrer"
+            >GitHub ↗</a>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
       <p>熊阔豪 · Xiong Kuohao</p>
-      <p>Designed and built with intention · 2026</p>
+      <p>Shenzhen / SUSTech</p>
+      <p>© <span data-year>2026</span></p>
     </footer>
-
-    <script src="script.js"></script>
   </body>
 </html>
