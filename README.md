@@ -1,17 +1,15 @@
-# 熊阔豪 · Creative Developer Portfolio
+# 熊阔豪 · AI 应用与 Agent 工程作品集
 
 面向生成式 AI、计算机视觉、创意开发、数据产品与 FPGA/RTL 项目实习的个人作品集。
 
 ## 视觉方向
 
-`Digital Folklore × Creative Engineering`
+简洁、便于招聘方快速浏览：左侧固定的个人信息与目录，右侧依次是关于、实习经历、项目、开源与荣誉、联系。
 
-- 使用绘朱颜项目的真实脸谱、制作过程、交互界面和 3D 打印素材。
-- 为本作品集额外生成的 AI 装饰图只作为氛围背景，不冒充真实项目结果。
-- HumanClaw 展示 RV32I CPU、五级流水线、冒险处理、验证体系与贪吃蛇 VGA Bonus。
-- 原生 HTML、CSS、JavaScript 实现文字揭示、视差、磁吸按钮、卡片倾斜、数据计数和可访问的脸谱切换。
-- 支持 `prefers-reduced-motion`，移动端自动关闭高强度指针交互。
-- 项目视频默认不自动播放，保留浏览器原生播放、暂停和进度控制。
+- 浅色 / 深色两套主题，跟随系统，也可以手动切换。
+- 原生 HTML、CSS、JavaScript，不需要构建，直接部署到 GitHub Pages。
+- 绘朱颜脸谱可切换，项目视频在弹窗里播放，不自动播放。
+- 支持 `prefers-reduced-motion`；手机端为单栏布局。
 
 ## 本地预览
 
