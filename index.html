@@ -28,13 +28,23 @@
 <body>
   <a class="skip-link" href="#content">跳到主要内容</a>
 
+  <div class="bg" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="spotlight" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
   <div class="shell">
     <!-- ============ 左侧固定栏 ============ -->
     <header class="intro">
       <div class="intro-top">
-        <img class="intro-mask" src="assets/images/hero/mask-vermilion.webp" alt="" width="1080" height="1080" />
-        <h1 class="name">熊阔豪 <span>Xiong Kuohao</span></h1>
-        <p class="role">AI 应用 / Agent 工程</p>
+        <div class="intro-mask-wrap">
+          <span class="ring" aria-hidden="true"></span>
+          <img class="intro-mask" src="assets/images/hero/mask-vermilion.webp" alt="" width="1080" height="1080" />
+        </div>
+        <h1 class="name">熊阔豪 <span class="en">Xiong Kuohao</span></h1>
+        <p class="role">AI 应用 / <span class="typer" data-words="Agent 工程|大模型评测|数据工程|计算机视觉">Agent 工程</span><span class="caret" aria-hidden="true"></span></p>
         <p class="tagline">
           南方科技大学计算机系本科生（2028 届）。我做让大模型<strong>真正干活</strong>的那一层：
           工作流编排、评测与数据，把它们落到能交付的业务里。
@@ -78,11 +88,18 @@
         </p>
 
         <dl class="stats">
-          <div><dt>GPA</dt><dd>3.67<small>/4.00</small></dd></div>
-          <div><dt>算法设计与分析</dt><dd>93</dd></div>
-          <div><dt>OpenCV 合入 PR</dt><dd>2</dd></div>
+          <div><dt>GPA</dt><dd><span data-count="3.67" data-decimals="2">3.67</span><small>/4.00</small></dd></div>
+          <div><dt>算法设计与分析</dt><dd><span data-count="93">93</span></dd></div>
+          <div><dt>OpenCV 合入 PR</dt><dd><span data-count="2">2</span></dd></div>
           <div><dt>黑客松</dt><dd>一等奖</dd></div>
         </dl>
+
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span>Python</span><span>Java</span><span>Agent Harness</span><span>Prompt 调优</span><span>多模型评测</span><span>FastAPI</span><span>Docker</span><span>OpenCV</span><span>MediaPipe</span><span>SQL</span><span>Claude Code</span><span>Verilog</span>
+            <span>Python</span><span>Java</span><span>Agent Harness</span><span>Prompt 调优</span><span>多模型评测</span><span>FastAPI</span><span>Docker</span><span>OpenCV</span><span>MediaPipe</span><span>SQL</span><span>Claude Code</span><span>Verilog</span>
+          </div>
+        </div>
 
         <div class="skills">
           <div><h3>语言</h3><p>Python · Java · C++ · JavaScript · SQL · Verilog</p></div>
@@ -95,7 +112,7 @@
       <section id="experience" class="section" aria-labelledby="exp-h">
         <h2 id="exp-h" class="section-h">实习经历</h2>
         <ol class="list">
-          <li class="card">
+          <li class="card glow">
             <p class="when">2026.10 — 至今</p>
             <div class="card-body">
               <h3>测试数据开发实习生 · <span>北京星川范式科技</span></h3>
@@ -108,7 +125,7 @@
               <ul class="tags"><li>Agent 评测</li><li>多模型试做</li><li>Prompt 调优</li><li>Python</li><li>Docker</li></ul>
             </div>
           </li>
-          <li class="card">
+          <li class="card glow">
             <p class="when">2026.07 — 2026.10</p>
             <div class="card-body">
               <h3>AI 工程实习生 · <span>深圳市原子创新科技</span></h3>
@@ -128,9 +145,10 @@
         <h2 id="proj-h" class="section-h">项目</h2>
 
         <!-- 精选：绘朱颜 -->
-        <article class="feature">
+        <article class="feature glow">
           <div class="feature-media">
-            <div class="mask-stage" aria-live="polite">
+            <div class="mask-stage" aria-live="polite" data-tilt>
+              <span class="orbit o1" aria-hidden="true"></span><span class="orbit o2" aria-hidden="true"></span>
               <img class="mask is-on" src="assets/images/hero/mask-vermilion.webp" alt="红、黑、金配色的英歌脸谱样例" width="1080" height="1080" data-mask="0" />
               <img class="mask" src="assets/images/hero/mask-ivory.webp" alt="白、红、黑配色的英歌脸谱样例" width="1080" height="1080" data-mask="1" loading="lazy" />
               <img class="mask" src="assets/images/hero/mask-teal.webp" alt="青绿、白、黑配色的英歌脸谱样例" width="1080" height="1080" data-mask="2" loading="lazy" />
@@ -163,7 +181,7 @@
         </dialog>
 
         <div class="grid">
-          <article class="tile">
+          <article class="tile glow">
             <div class="tile-art tile-art-agent" aria-hidden="true">
               <span>选题</span><span>口播稿</span><span>拍摄</span><span>剪辑</span><span>发布</span><span>复盘</span>
             </div>
@@ -175,7 +193,7 @@
             </div>
           </article>
 
-          <article class="tile">
+          <article class="tile glow">
             <img class="tile-img" src="assets/images/nhanes/dashboard.webp" alt="NHANES 健康老龄化分析结果页" width="1440" height="900" loading="lazy" />
             <div class="tile-body">
               <p class="kicker">数据分析 · 公开数据集</p>
@@ -189,7 +207,7 @@
             </div>
           </article>
 
-          <article class="tile">
+          <article class="tile glow">
             <img class="tile-img" src="assets/images/humanclaw/pipeline-design.png" alt="HumanClaw 五级流水线数据通路架构图" width="1672" height="941" loading="lazy" />
             <div class="tile-body">
               <p class="kicker">课程项目 · 团队</p>
@@ -203,7 +221,7 @@
             </div>
           </article>
 
-          <article class="tile">
+          <article class="tile glow">
             <img class="tile-img" src="assets/images/huizhuyan/painted-progress.webp" alt="3D 打印英歌脸谱逐步手工上色" width="1600" height="2133" loading="lazy" />
             <div class="tile-body">
               <p class="kicker">更多小作品</p>
@@ -221,12 +239,12 @@
       <section id="opensource" class="section" aria-labelledby="os-h">
         <h2 id="os-h" class="section-h">开源与荣誉</h2>
         <div class="oss">
-          <a class="pr" href="https://github.com/opencv/opencv/pull/29040" target="_blank" rel="noreferrer">
+          <a class="pr glow" href="https://github.com/opencv/opencv/pull/29040" target="_blank" rel="noreferrer">
             <span class="pr-state">Merged</span>
             <span class="pr-title">imgproc: add kernel size validation in boxFilter</span>
             <span class="pr-meta">opencv/opencv #29040 ↗</span>
           </a>
-          <a class="pr" href="https://github.com/opencv/opencv/pull/29145" target="_blank" rel="noreferrer">
+          <a class="pr glow" href="https://github.com/opencv/opencv/pull/29145" target="_blank" rel="noreferrer">
             <span class="pr-state">Merged</span>
             <span class="pr-title">Fix remap nearest rounding（含 OpenCL 路径）</span>
             <span class="pr-meta">opencv/opencv #29145 ↗</span>
@@ -248,8 +266,8 @@
         <h2 id="contact-h" class="section-h">联系</h2>
         <p class="contact-big">有合适的实习机会，<br />或者想聊聊 Agent？</p>
         <p class="contact-links">
-          <a class="btn" href="mailto:12411821@mail.sustech.edu.cn">发邮件给我</a>
-          <a class="btn ghost" href="https://github.com/MrBear999-ui" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn magnetic" href="mailto:12411821@mail.sustech.edu.cn">发邮件给我</a>
+          <a class="btn ghost magnetic" href="https://github.com/MrBear999-ui" target="_blank" rel="noreferrer">GitHub</a>
         </p>
         <footer class="foot">© <span data-year>2026</span> 熊阔豪 · 深圳 · 南方科技大学</footer>
       </section>
